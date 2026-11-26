@@ -1,8 +1,5 @@
 # Metric queries
 
-Put each decision metric here as a query or script anyone can rerun, named for the metric (for example paid-within-30.sql).
-Link it from docs/DECISION-001.md and context/EVALS.md.
-
 ## Gemini proxy usefulness
 
 Use the Python standard-library runner to create the SQLite database and table, record each response, and print the metric. No `sqlite3` command-line installation is required:
