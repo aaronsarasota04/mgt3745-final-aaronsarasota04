@@ -46,7 +46,7 @@ The riskiest assumption in delegating the job matching tool is that if it fails 
 
 ## 5. Evals
 - **Code:** `API=https://mgt3745-hw4.arahim.workers.dev npm test`; 9 tests, 9 passed, 0 skipped. `npm run test:unit` runs the browser and Worker suites: 20 tests, 20 passed, 0 skipped. Screenshot in README.
-- **Judgment:** docs/JUDGMENT.md, 10 questions, two graders, agreement 6/10 (60%).
+- **Decision metric:** [Gemini proxy usefulness query](../evals/queries/gemini-usefulness.sql) counts how many of three users would research at least one suggested role; at least two yes responses meets the threshold.
 
 ## Verification table (carried from HW4)
 <!-- Paste your HW4 verification table here; it is the ancestor of section 3. -->
