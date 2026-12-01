@@ -1,6 +1,6 @@
 # Context Scaffold Audits
 
-## Audit 1: <2026-11-11> (before the November 12 check-in)
+## Audit 1: <2026-11-11>
 
 | File | Reader | Last changed | Finding | Verdict | PR |
 | --- | --- | --- | --- | --- | --- |
