@@ -3,26 +3,22 @@
 
 **One sentence:** This product compares your skills with a job’s requirements to help seniors pursue full-time roles and sophomores or juniors find internships and enter the job market.
 
-**Deployed:** <https URL of the live product>  
-**Status:** working-> 8 STYLE.md token misses need to be fixed.
+**Deployed:** <https://aaronsarasota04.github.io/mgt3745-final-aaronsarasota04/>  
+**Status:** Product is working now.
 **Hours spent:** 12 (including HW1-5)
 
 ## See It Work
 
-![The product in use](docs/img/see-it-work.gif)
+![The product in use](<docs/img/Recording 2026-11-30 192116.gif>)
 
 ## Who It Is For
 
-<One paragraph from context/USERS.md: the person, the job, and why today's alternatives fall short.>
+The primary user is a senior Computer Science student at Georgia Tech who is deciding whether to pursue a software or data engineering role before graduation. The product is especially useful for applicants without internship experience who rely on projects and personal evidence, and for applicants with internship experience who are seeking full-time conversion. Existing job boards and rigid checklists can make a partial match look like an automatic rejection, even when projects, relevant experience, a recruiter relationship, or team hiring capacity may make an application worthwhile.
 
 ## Run It
 
-```bash
-npm install
-npm test                
-npx wrangler dev       
 
-```
+The deployed Worker is <https://mgt3745-hw4.arahim.workers.dev>. Deployment and clean-checkout steps are documented in [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## The Record
 
@@ -43,4 +39,4 @@ npx wrangler dev
 
 ## AI Use
 
-<Which tools wrote what, in two or three sentences. The detail lives in docs/DDR-LOG.md; this paragraph orients a stranger.>
+Bolt.new initially generated the Gemini role-suggestion UI, and GitHub Copilot assisted with implementation review and fixes across the browser app and Cloudflare Worker. Copilot also supported test, documentation, sourcing, and deployment work; Aaron Rahim made the final decisions and reviewed or verified the code and evidence recorded in [docs/DDR-LOG.md](docs/DDR-LOG.md).
