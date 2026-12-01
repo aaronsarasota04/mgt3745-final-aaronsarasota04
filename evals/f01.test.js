@@ -273,3 +273,22 @@ test('EARS 10: a network failure clears suggestions from the previous successful
   assert.equal(elements['suggestions-list'].hidden, true);
   assert.match(elements['suggest-status'].textContent, /Could not reach the server/);
 });
+
+test('STYLE: app uses every shared token and has no external presentation assets', () => {
+  const html = readFileSync('index.html', 'utf8');
+  const css = readFileSync('styles.css', 'utf8');
+
+  assert.match(css, /--color-primary:\s*#1F3A5F/);
+  assert.match(css, /--color-accent:\s*#FFD700/);
+  assert.match(css, /--color-background:\s*#FFFFFF/);
+  assert.match(css, /--color-text:\s*#1A1A1A/);
+  assert.match(css, /--font-body:\s*Arial,\s*sans-serif/);
+  assert.match(css, /--font-heading:\s*"Times New Roman",\s*serif/);
+  assert.match(css, /--font-size-min:\s*12px/);
+  assert.match(css, /--space-unit:\s*8px/);
+  assert.match(css, /--radius:\s*4px/);
+
+  assert.doesNotMatch(html, /(?:src|href|content)=["']https?:\/\//i);
+  assert.doesNotMatch(html, /@import/i);
+  assert.doesNotMatch(css, /@import|font-face|https?:\/\//i);
+});
