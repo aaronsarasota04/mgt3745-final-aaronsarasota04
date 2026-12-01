@@ -27,7 +27,7 @@ The deployed Worker is <https://mgt3745-hw4.arahim.workers.dev>. Deployment and 
 | Problem and success measures | [context/PROJECT.md](context/PROJECT.md) |
 | Users and jobs | [context/USERS.md](context/USERS.md) |
 | Features (EARS rows) | [context/FEATURES.md](context/FEATURES.md) |
-| Architecture and ADRs | [context/ARCHITECTURE.md](context/ARCHITECTURE.md), [docs/ADR-001.md](docs/ADR-001.md) |
+| Architecture and ADRs | [context/ARCHITECTURE.md](context/ARCHITECTURE.md)|
 | Evals, RAT, Stakes, production verdict | [context/EVALS.md](context/EVALS.md) |
 | Delegation log | [docs/DDR-LOG.md](docs/DDR-LOG.md) |
 | Decision memo | [docs/DECISION-001.md](docs/DECISION-001.md) |
