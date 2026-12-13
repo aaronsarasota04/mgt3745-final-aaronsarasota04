@@ -49,3 +49,16 @@ Context: This feature is important to ensure user-entered skills and job skills 
 Decision: We choose Build, represented by the hand-built option, to store user input with Cloudflare Worker and D1. Its weighted total of 79 is higher than the existing-service option at 70 and the AI-assisted build option at 75. The switching-cost score reflects the experience of moving the data to a Worker and D1 once during this assignment. AI assisted implementation, but I retained responsibility for inspecting and verifying the Worker, its bind() usage, its 400 validation path, and its connection to the page. The 1/3/5 anchors were used consistently: 1 = least favorable, 3 = moderate, 5 = most favorable.
 
 Consequences: Testing is harder because it must cover the browser, the data transfer from the browser to the Worker, request validation, failed network requests, and the D1 binding rather than only the local calculator. The shared table may contain a stranger's skills or other sensitive information, creating security and privacy risks if unauthorized users can access it or if the data is retained too long. Cloudflare usage and storage costs also make a predictable cost ceiling harder to guarantee, so request limits, retention rules, and usage monitoring are needed to control expenses. Revisit this ADR if these risks require stronger access controls, offline-first persistence, retention controls, or a predictable cost ceiling.
+
+## Gate(Authentication)
+
+| Criterion | Weight | Hand-built option | Existing-service option | AI-assisted build |
+|---|---:|---:|---:|---:|
+| Cost to start |2 | | | |
+| Cost to maintain |5 | | | |
+| Time to working |5 | | | |
+| Inspectability |5 | | | |
+| Switching cost |1 | | | |
+| Fit to spec |4 | | | |
+| **Weighted total** | | **79** | **70** | **75** |
+
