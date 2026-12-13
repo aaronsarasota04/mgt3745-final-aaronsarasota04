@@ -13,6 +13,7 @@
 | 5 | Summarize fit based on the match result | Attractive (inferred) | PROFILE-01, especially applicants without internships | INT-01: Saturday, September 5, 2026 | INT-01 reported receiving an offer at a different level than the role initially targeted. This supports exploring decision guidance, but does not show that a threshold summary would have changed his decision. |
 | 6 | Save and restore submitted entries through the Worker and D1 | Unclassified (not assessed) | PROFILE-01 and PROFILE-02 | INT-01: Saturday, September 5, 2026; INT-02: Friday, September 25, 2026 | Neither INT-01 nor INT-02 discussed saving or restoring tool input. There is no interview evidence to assign a Kano class to persistence. |
 | 7 | Suggest similar job roles using the user's skillset and a Gemini API response | Unclassified (not assessed) | PROFILE-01 and PROFILE-02 | No interview evidence | This is a proposed discovery feature; neither interview assessed AI-generated job-role suggestions. |
+| 8 | Adjacent-skills exclusion: treat similar skills, (eg. Azure, AWS, and GCP), as a 50% skill match rather than a non-match | Performance (inferred) | PROFILE-01 and PROFILE-02 | FEEDBACK-01: Tuesday, November 25, 2026 | FEEDBACK.md: User 1 said Azure experience should improve the 25% fit because it transfers to AWS, motivating adjacent-skill weighting; this note is supporting feedback, not a directly validated feature test. |
 
 Interview dates are supplied for context; the table records whether each interview provided direct evidence for a feature. Kano classifications remain provisional because no feature-by-feature Kano questions were asked.
 
@@ -74,6 +75,7 @@ This feature is designed for two early-career technical applicant segments: appl
 - IF the computed match score is below 50%, THEN THE SYSTEM SHALL display a weak-fit summary and list all missing qualifications in descending order of the job list.
 - IF the computed match score is between 0% and 100% inclusive, THEN THE SYSTEM SHALL show the matched skills and missing skills as separate lists to support objective review of the comparison.
 - THE SYSTEM SHALL ignore blank entries and duplicate values after normalization so that match calculations are repeatable and objectively testable.
+- WHEN the user enters a skill that is similar but not the same as a skill required for the job, THE SYSTEM SHALL treat it as a 50% skill match rather than a non-match.
 - IF the user reloads the page after comparing two lists, THEN THE SYSTEM SHALL restore both entered lists from saved browser state.
 - IF a submitted entry exceeds 2,000 characters, THEN THE SYSTEM SHALL reject it with a 400 response and identify that the entry is too long.
 - WHEN the user requests similar jobs with a non-empty skillset, THE SYSTEM SHALL send the skillset to the Gemini API through the server and display suggested job roles with a short explanation of their relationship to the skillset and relevant skills to build.
