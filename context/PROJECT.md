@@ -1,24 +1,40 @@
-# PROJECT
+# PROJECT.md
+---
+
+## Project Brief
+
+**Problem:** Graduating computer science students cannot easily tell whether their existing skills and adjacent experience are sufficient to pursue a partially matched software or data engineering role before changing what they learn or apply for.
+
+**Numbered success measures:**
+1. The user can enter comma- or line-separated applicant skills and job requirements.
+2. The system computes an exact skill match as a percentage and distinguishes exact, adjacent, and missing skills.
+3. Similar skills such as Azure, AWS, and GCP receive a 50% match instead of being treated as unrelated.
+4. The system displays matched and missing skills separately and preserves a clear fit summary.
+5. Valid drafts survive page reloads and persist through the Worker and D1.
+6. Similar job suggestions come from Gemini through the server, not browser-visible credentials.
+7. Invalid input is rejected and Gemini or network failures are shown without losing entered values.
+8. The browser and Worker suites run with documented commands, with failures and skips reported truthfully.
+
 ---
 
 ## 1. Candidate Problem  .
 
-* As a CS Major in my last semester job searching, I am unsure how much to invest learning on using different tools and frameworks used by a data and software engineer. Companies hiring recent graduates are expecting them to have experience with a tech stack equivalent to someone with a few years of experience , while college curricula are yet to adapt with the updated standard. 
+* As a CS Major in my last semester job searching, I am unsure how much to invest learning on using different tools and frameworks used by a data and software engineer. Companies hiring recent graduates are expecting them to have experience with a tech stack equivalent to someone with a few years of experience , while college curricula are yet to adapt with the updated standard.
 
 ---
 
-## 2. Wickedness Test  
+## 2. Wickedness Test
 
-* No immediate or ultimate test - Industry tools are changing very rapidly, and different companies use different tools. For example my internship used Microsoft Azure as a cloud provider, some other companies use AWS and GCP. There is a chance some new cloud provider comes out. Cloud computing was not even a thing 20 years ago. 
+* No immediate or ultimate test - Industry tools are changing very rapidly, and different companies use different tools. For example my internship used Microsoft Azure as a cloud provider, some other companies use AWS and GCP. There is a chance some new cloud provider comes out. Cloud computing was not even a thing 20 years ago.
 * No exhaustively describable solution set - I can try mastering everything the job description wants ( for example for a data engineer role stuff like Databricks, Snowflake, LangChain, LangGraph, Docker, etc), but something new can come out soon and the employer can change the job description to meet industry standards, which means I will have to re learn
 * The problem solver is liable for consequences - If i do not meet the company's job requirements, companies will not hire me, leaving me with no job after graduation, and it makes me liable since I am responsible for making sure I meet job requirements. It is not on the college .
-* Solutions are good or bad rather than true or false - There are many sets of tools to master on your own, or even do an internship (which again is very hard to land in this job market and falls under the same umbrella as this problem) . What set tools to master depend on the specific job I am applying to, and can be a good choice or bad choice. Software tools used today are a good choice compared to legacy tools which will be considered a bad choice (however Informatica is still being used today in some places so there are some exceptions.) 
+* Solutions are good or bad rather than true or false - There are many sets of tools to master on your own, or even do an internship (which again is very hard to land in this job market and falls under the same umbrella as this problem) . What set tools to master depend on the specific job I am applying to, and can be a good choice or bad choice. Software tools used today are a good choice compared to legacy tools which will be considered a bad choice (however Informatica is still being used today in some places so there are some exceptions.)
 
 **Verdict: This is a wicked problem because there is no permanent solution to the skills gap. Students must continuously adapt as technologies, employer expectations, and job requirements change.**
 
 ---
 
-## 3. Three Framings  
+## 3. Three Framings
 
 **Framing A (the obvious one): Students are struggling to get a job in the tech industry due to a gap in skills used by employers.**
 
@@ -28,7 +44,7 @@
 
 ---
 
-## 4. Commit and Justify  
+## 4. Commit and Justify
 
 **Chosen framing: Framing A**
 
@@ -38,7 +54,7 @@
 
 ---
 
-## 5. Oath Check  
+## 5. Oath Check
 
 **The tool I already assumed: Universities should have courses for CS students which directly align with the skills employers are looking for today**
 
@@ -46,7 +62,7 @@
 
 ---
 
-## 6. Adequacy Sketch  
+## 6. Adequacy Sketch
 
 > you had reached it? (Worth 10 points. Do not skip this one.)
 
