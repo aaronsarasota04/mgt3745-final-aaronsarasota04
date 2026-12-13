@@ -53,8 +53,5 @@ The riskiest assumption in delegating the job matching tool is that if it fails 
 | Judgment eval agreement was below the 80% threshold (60%) | 1 | Judgment eval | JUDGMENT |
 
 ## 5. Evals
-- **Code:** `API=https://mgt3745-hw4.arahim.workers.dev npm test`; 9 tests, 9 passed, 0 skipped. `npm run test:unit` runs the browser and Worker suites: 20 tests, 20 passed, 0 skipped. Screenshot in README.
+- **Code:** `API=https://mgt3745-hw4.arahim.workers.dev npm test` is the deployed API command retained for integration runs. Today's `npm test` ran 12 browser and style tests in evals/f01.test.js: 12 passed, 0 failed, 0 skipped. `PROXY_URL=https://mgt3745-hw4.arahim.workers.dev npm run test:proxy` ran 1 Worker proxy test in worker/test/key.test.js: 1 passed, 0 failed, 0 skipped. Across both suites, 13 tests were run: 13 passed and 0 skipped.
 - **Decision metric:** [Gemini proxy usefulness query](../evals/queries/gemini-usefulness.sql) counts how many of three users would research at least one suggested role; at least two yes responses meets the threshold.
-
-## Verification table (carried from HW4)
-<!-- Paste your HW4 verification table here; it is the ancestor of section 3. -->
