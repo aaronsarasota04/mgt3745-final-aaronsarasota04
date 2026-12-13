@@ -54,11 +54,22 @@ Consequences: Testing is harder because it must cover the browser, the data tran
 
 | Criterion | Weight | Hand-built option | Existing-service option | AI-assisted build |
 |---|---:|---:|---:|---:|
-| Cost to start |2 | | | |
-| Cost to maintain |5 | | | |
-| Time to working |5 | | | |
-| Inspectability |5 | | | |
-| Switching cost |1 | | | |
-| Fit to spec |4 | | | |
-| **Weighted total** | | **79** | **70** | **75** |
+| Cost to start |2 | 5 | 3 | 4 |
+| Cost to maintain |5 | 4 | 3 | 3 |
+| Time to working |5 | 1 | 5 | 2 |
+| Inspectability |5 | 2 | 5 | 3 |
+| Switching cost |1 | 2 | 3 | 2 |
+| Fit to spec |2 | 3 | 4 | 3 |
+| **Weighted total out of 100** | | 53 | 82 | 56 |
 
+Title and date: Authentication before Gemini and D1 data crossings, 2026-12-13
+
+Status: Accepted, will supersede ADR-002 once implemented
+
+Door: Buy (Firebase).
+
+Context: The browser currently calls `/job-suggestions` and `/entries` through the Cloudflare Worker, but neither route verifies the caller's identity. The job-suggestion route sends user skills and optional job text to Google Gemini and stores the skillset plus API output in D1. The `/entries` route currently returns every D1 row to any caller. CORS only controls which browser origins the browser may permit; it does not authenticate a caller. The route can still be called by `curl`, a server, another script, or a browser that ignores the intended origin policy.
+
+Decision: The application will use Firebase to establish user identity. The Firebase ID token will be transmitted to the Cloudflare Worker and verified server-side before any protected data operations are performed.The D1 database schema will be modified to include a user_id column associating each stored skill record with its respective Firebase user id.The Cloudflare Worker will enforce user-level authorization for data retrieval. Authenticated users may only retrieve records associated with their own verified Firebase user ID. Users will not be permitted to insert, update, or delete records through the API.All external data transfers to Google Gemini will occur through the Cloudflare Worker after authentication, transmitting only the information necessary for processing. Firebase credentials and authentication tokens will never be shared with Gemini.
+
+Consequences: Introduces additional architectural complexity by integrating Firebase Authentication with the Cloudflare Worker and D1 database.Adds another external service dependency, increasing the number of potential points of failure.If Firebase Authentication experiences an outage, users may be unable to authenticate and access protected application functionality.Requires additional implementation and maintenance for token verification, authorization, and user identity management.
