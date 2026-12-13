@@ -7,8 +7,11 @@ The riskiest assumption in delegating the job matching tool is that if it fails 
 
 ## Prediction Stake (Date: December 13, 2026)
 - **Tight:** At least 2 users will run both features - calculating job skills match and similar job recommendation.
+  - Resolved 2026-12-13: Supported. The [real-user feedback](../docs/FEEDBACK.md) shows all 3 users attempted both job-skill comparison and similar-role suggestions. The [Gemini usefulness metric](../evals/queries/gemini-usefulness.sql) has 3 participants, 2 yes responses, and reports `MEETS THRESHOLD`.
 - **Loose:** There will be constructive feedback from users to help me make it better.
+  - Resolved 2026-12-13: Supported. [Real-user feedback](../docs/FEEDBACK.md) includes constructive suggestions: User 1 noted that transferable cloud experience should affect the 25% fit, while the recruiter requested a way to assess soft skills such as leadership and team fit.
 - **Open:** There will be a user who is not satisfied with the product.
+  - Resolved 2026-12-13: Not supported by the recruiter notes. The recruiter compared 10 applicant skills with 8 role requirements, received a 75% match, and answered "Not disappointed" with the product. The recruiter did request an enhancement for soft-skill fit, but did not express dissatisfaction with the product.
 
 ## 2. Prediction Stake (before build, September 28, 2026 10:51PM ET)
 <!-- At least one of each. Never edit the prediction text; add resolutions below it. -->
