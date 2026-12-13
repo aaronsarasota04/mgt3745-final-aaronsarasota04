@@ -5,6 +5,11 @@
      and what would show it is false. -->
 The riskiest assumption in delegating the job matching tool is that if it fails to calculate a percentage match between user and job skills, it makes the delegation pointless. If the compare fit button is missing, or if pressed does not show either a percentage fit or a error message, it shows as false.
 
+## Prediction Stake (Date: December 13, 2026)
+- **Tight:** At least 2 users will run both features - calculating job skills match and similar job recommendation.
+- **Loose:** There will be constructive feedback from users to help me make it better.
+- **Open:** There will be a user who is not satisfied with the product.
+
 ## 2. Prediction Stake (before build, September 28, 2026 10:51PM ET)
 <!-- At least one of each. Never edit the prediction text; add resolutions below it. -->
 - **Tight:** At least 3 out of 4 EARS rows related to the new feature (GEMINI API job suggestions) will pass on the tool's first output
