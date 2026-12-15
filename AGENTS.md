@@ -11,6 +11,7 @@ Before making a change:
 - Read [context/CLAUDE.md](context/CLAUDE.md) for canonical implementation instructions.
 - Read [context/STANDARDS.md](context/STANDARDS.md) for code and style standards.
 - Read [context/FEATURES.md](context/FEATURES.md) when the request touches a feature.
+- Read [context/STYLE.md](context/STYLE.md) before creating or revising the interface.
 - Do not edit files in `context/` unless the request asks for that context to change.
 
 ## Repository layout
