@@ -55,3 +55,11 @@ The riskiest assumption in delegating the job matching tool is that if it fails 
 ## 5. Evals
 - **Code:** `API=https://mgt3745-hw4.arahim.workers.dev npm test` is the deployed API command retained for integration runs. Today's `npm test` ran 12 browser and style tests in evals/f01.test.js: 12 passed, 0 failed, 0 skipped. `PROXY_URL=https://mgt3745-hw4.arahim.workers.dev npm run test:proxy` ran 1 Worker proxy test in worker/test/key.test.js: 1 passed, 0 failed, 0 skipped. Across both suites, 13 tests were run: 13 passed and 0 skipped.
 - **Decision metric:** [Gemini proxy usefulness query](../evals/queries/gemini-usefulness.sql) counts how many of three users would research at least one suggested role; at least two yes responses meets the threshold.
+
+## RAT verdict(December 14,2026)
+
+**Confirmed.** The risk is resolved: the browser calculates and displays a percentage match or a validation/error message. Evidence comes from the browser and style tests in [evals/f01.test.js](../evals/f01.test.js), especially `EARS 1` for percentage calculation, `EARS 2` for invalid input, `EARS 3` through `EARS 8` for result and persistence behavior, and `EARS 9` and `EARS 10` for Gemini suggestions and failures. The RAT statement above remains unchanged.
+
+## Production verdict(December 14,2026)
+
+**Ship to a limited, monitored sample; do not broaden rollout until ADR-003 is implemented.** [DECISION-001.md](../docs/DECISION-001.md) resolves the decision to ship based on 2 of 3 users saying they would research at least one suggested role, meeting the 2-of-3 threshold. [FEEDBACK.md](../docs/FEEDBACK.md) provides the real-user evidence: all 3 users attempted both features, 2 users gave somewhat disappointing or improvement-oriented answers, and the recruiter was not disappointed. These are only 3 users, so the evidence is suggestive rather than representative. The guardrail remains that the Gemini API key stay server-side, verified by the key-exposure check in [worker/test/key.test.js](../worker/test/key.test.js) and the browser tests in [evals/f01.test.js](../evals/f01.test.js). Once [ADR-003](ARCHITECTURE.md) is implemented for authentication and user-level D1 authorization, the product can be rolled out to more users.

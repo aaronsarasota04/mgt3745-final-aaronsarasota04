@@ -15,10 +15,23 @@
 
 The primary user is a senior Computer Science student at Georgia Tech who is deciding whether to pursue a software or data engineering role before graduation. The product is especially useful for applicants without internship experience who rely on projects and personal evidence, and for applicants with internship experience who are seeking full-time conversion. Existing job boards and rigid checklists can make a partial match look like an automatic rejection, even when projects, relevant experience, a recruiter relationship, or team hiring capacity may make an application worthwhile.
 
-## Run It
+## How to Run
 
+- Published app: [Job Match Checker](https://aaronsarasota04.github.io/mgt3745-final-aaronsarasota04/)
+- Deployed: [Cloudflare Worker](https://mgt3745-hw4.arahim.workers.dev/entries)
 
-The deployed Worker is <https://mgt3745-hw4.arahim.workers.dev>. Deployment and clean-checkout steps are documented in [docs/DEPLOY.md](docs/DEPLOY.md).
+From a fresh Codespace:
+
+1. Run `npm install`.
+2. Run the Worker code eval against the deployed Worker:
+
+   ```sh
+   API=https://mgt3745-hw4.arahim.workers.dev npm test
+   ```
+
+3. Run the full browser and Worker suite with `npm run test:unit`. The Worker tests write records to the shared D1 database and exercise the configured Gemini failure path; run them when the deployed services are available.
+
+Deploy changes only when requested. Deployment and clean-checkout steps are documented in [docs/DEPLOY.md](docs/DEPLOY.md).
 
 ## The Record
 
@@ -29,7 +42,7 @@ The deployed Worker is <https://mgt3745-hw4.arahim.workers.dev>. Deployment and 
 | Features (EARS rows) | [context/FEATURES.md](context/FEATURES.md) |
 | Architecture and ADRs | [context/ARCHITECTURE.md](context/ARCHITECTURE.md)|
 | Evals, RAT, Stakes, production verdict | [context/EVALS.md](context/EVALS.md) |
-| Delegation log | [docs/DDR-LOG.md](docs/DDR-LOG.md) |
+| Delegation log (9 entries) | [docs/DDR-LOG.md](docs/DDR-LOG.md) |
 | Decision memo | [docs/DECISION-001.md](docs/DECISION-001.md) |
 | Real-user feedback | [docs/FEEDBACK.md](docs/FEEDBACK.md) |
 | Scaffold audits | [docs/AUDIT.md](docs/AUDIT.md) |

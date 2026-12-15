@@ -27,31 +27,22 @@ Before making a change:
 
 ## Build and run commands
 
-Run the static app locally:
+Published app: [Job Match Checker](https://aaronsarasota04.github.io/mgt3745-final-aaronsarasota04/)
 
-```sh
-python3 -m http.server 8000
-```
+Deployed Worker: [Cloudflare Worker](https://mgt3745-hw4.arahim.workers.dev/entries)
 
-Open `http://localhost:8000`.
+From a fresh Codespace:
 
-Run the browser and style suite:
+1. Run `npm install`.
+2. Run the Worker code eval against the deployed Worker:
 
-```sh
-npm test
-```
+   ```sh
+   API=https://mgt3745-hw4.arahim.workers.dev npm test
+   ```
 
-Run the deployed Worker key-exposure check:
+3. Run the full browser and Worker suite with `npm run test:unit`. The Worker tests write records to the shared D1 database and exercise the configured Gemini failure path; run them when the deployed services are available.
 
-```sh
-npm run test:proxy
-```
-
-Override the deployed Worker URL for testing:
-
-```sh
-PROXY_URL=https://<your-worker>.workers.dev npm run test:proxy
-```
+4. Run the static app locally with `python3 -m http.server 8000`, then open `http://localhost:8000`.
 
 Deploy changes only when requested. Deployment steps are in [docs/DEPLOY.md](docs/DEPLOY.md).
 
