@@ -5,7 +5,7 @@
 
 **Deployed:** <https://aaronsarasota04.github.io/mgt3745-final-aaronsarasota04/>  
 **Status:** Product is working now.
-**Hours spent:** 12 (including HW1-5)
+**Hours spent:** [DDR-001](docs/DDR-001.md) 2.75 saved; [DDR-002](docs/DDR-002.md) 3.25 saved; [DDR-003](docs/DDR-003.md) 3.75 saved; [DDR-004](docs/DDR-004.md) 6.75 saved; [DDR-005](docs/DDR-005.md) 7.5 saved; [DDR-006](docs/DDR-006.md) 3.25 saved; [DDR-007](docs/DDR-007.md) 5.65 saved; [DDR-008](docs/DDR-008.md) 4.65 saved; [DDR-009](docs/DDR-009.md) 0.9 saved. DDR sum: 38.45 hours saved, based on [docs/DDR-LOG.md](docs/DDR-LOG.md).
 
 ## See It Work
 
